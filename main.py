@@ -346,4 +346,4 @@ def main():
 if __name__ == "__main__":
     main()
 
-# Entry: friendly robot baking bread, drawn in pure stdlib Python.
+# Entry: a friendly robot baking bread, drawn in pure stdlib Python.
